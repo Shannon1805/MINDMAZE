@@ -1,0 +1,6 @@
+{
+  "name": "MINDMAZE - Intelligent 2D Adventure Game (CART & LDA)",
+  "description": "A mystery top-down 2D adventure maze game where real-time CART (Decision Tree) and Linear Discriminant Analysis (LDA) machine learning algorithms drive game events, enemy aggression, and dynamic zone behavior.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
